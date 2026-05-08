@@ -1,0 +1,184 @@
+[
+  {
+    "id": 1,
+    "title": "Classic Spaghetti Carbonara",
+    "description": "A traditional Italian pasta dish with eggs, cheese, pancetta, and black pepper.",
+    "image": "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=400",
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 4,
+    "difficulty": "Medium",
+    "ingredients": [
+      "400g spaghetti",
+      "200g pancetta or guanciale, diced",
+      "4 large eggs",
+      "100g Pecorino Romano cheese, grated",
+      "Black pepper to taste",
+      "Salt for pasta water"
+    ],
+    "instructions": [
+      "Bring a large pot of salted water to boil and cook spaghetti according to package directions.",
+      "While pasta cooks, fry pancetta in a large skillet until crispy.",
+      "In a bowl, whisk together eggs, grated cheese, and plenty of black pepper.",
+      "Reserve 1 cup of pasta water, then drain the pasta.",
+      "Remove skillet from heat, add pasta to pancetta, and toss.",
+      "Quickly stir in egg mixture, adding pasta water as needed to create a creamy sauce.",
+      "Serve immediately with extra cheese and black pepper."
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Homemade Margherita Pizza",
+    "description": "Simple and delicious pizza with fresh mozzarella, tomatoes, and basil.",
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400",
+    "prepTime": 90,
+    "cookTime": 15,
+    "servings": 2,
+    "difficulty": "Medium",
+    "ingredients": [
+      "500g pizza dough (store-bought or homemade)",
+      "200g crushed tomatoes",
+      "250g fresh mozzarella, sliced",
+      "Fresh basil leaves",
+      "2 tbsp olive oil",
+      "2 cloves garlic, minced",
+      "Salt and pepper to taste"
+    ],
+    "instructions": [
+      "Preheat oven to 475°F (245°C) with a pizza stone if available.",
+      "Roll out pizza dough on a floured surface to desired thickness.",
+      "Mix crushed tomatoes with garlic, olive oil, salt, and pepper.",
+      "Spread tomato sauce evenly over the dough, leaving a border for the crust.",
+      "Arrange mozzarella slices on top of the sauce.",
+      "Transfer to oven and bake for 12-15 minutes until crust is golden and cheese is bubbly.",
+      "Remove from oven, top with fresh basil leaves, and serve hot."
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Chicken Stir-Fry",
+    "description": "Quick and healthy stir-fry with chicken and colorful vegetables.",
+    "image": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=400",
+    "prepTime": 15,
+    "cookTime": 15,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      "500g chicken breast, sliced thin",
+      "2 bell peppers, sliced",
+      "1 broccoli head, cut into florets",
+      "2 carrots, julienned",
+      "3 tbsp soy sauce",
+      "2 tbsp oyster sauce",
+      "1 tbsp sesame oil",
+      "2 cloves garlic, minced",
+      "1 tsp fresh ginger, grated",
+      "2 tbsp vegetable oil"
+    ],
+    "instructions": [
+      "Heat vegetable oil in a large wok or skillet over high heat.",
+      "Add chicken and stir-fry until cooked through, about 5-6 minutes. Remove and set aside.",
+      "Add more oil if needed, then stir-fry garlic and ginger for 30 seconds.",
+      "Add all vegetables and stir-fry for 4-5 minutes until tender-crisp.",
+      "Return chicken to the wok.",
+      "Add soy sauce, oyster sauce, and sesame oil. Toss everything together.",
+      "Serve hot over rice or noodles."
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Chocolate Chip Cookies",
+    "description": "Classic chewy chocolate chip cookies that everyone loves.",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400",
+    "prepTime": 15,
+    "cookTime": 12,
+    "servings": 24,
+    "difficulty": "Easy",
+    "ingredients": [
+      "2 1/4 cups all-purpose flour",
+      "1 tsp baking soda",
+      "1 tsp salt",
+      "1 cup butter, softened",
+      "3/4 cup granulated sugar",
+      "3/4 cup brown sugar",
+      "2 large eggs",
+      "2 tsp vanilla extract",
+      "2 cups chocolate chips"
+    ],
+    "instructions": [
+      "Preheat oven to 375°F (190°C).",
+      "Mix flour, baking soda, and salt in a bowl.",
+      "In a large bowl, cream together butter and both sugars until fluffy.",
+      "Beat in eggs and vanilla extract.",
+      "Gradually stir in flour mixture until just combined.",
+      "Fold in chocolate chips.",
+      "Drop rounded tablespoons of dough onto ungreased baking sheets.",
+      "Bake for 9-12 minutes until golden brown.",
+      "Cool on baking sheet for 2 minutes before transferring to a wire rack."
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Caesar Salad",
+    "description": "Crisp romaine lettuce with creamy Caesar dressing and parmesan.",
+    "image": "https://images.unsplash.com/photo-1546793665-c74683f339c1?w=400",
+    "prepTime": 15,
+    "cookTime": 0,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      "2 romaine lettuce heads, chopped",
+      "1 cup croutons",
+      "1/2 cup Parmesan cheese, shaved",
+      "1/2 cup mayonnaise",
+      "2 tbsp lemon juice",
+      "2 cloves garlic, minced",
+      "2 tsp Dijon mustard",
+      "2 tsp Worcestershire sauce",
+      "1/4 cup olive oil",
+      "Salt and pepper to taste"
+    ],
+    "instructions": [
+      "In a small bowl, whisk together mayonnaise, lemon juice, garlic, Dijon mustard, and Worcestershire sauce.",
+      "Slowly drizzle in olive oil while whisking to emulsify.",
+      "Season dressing with salt and pepper to taste.",
+      "Place chopped romaine in a large bowl.",
+      "Add dressing and toss to coat evenly.",
+      "Top with croutons and shaved Parmesan.",
+      "Serve immediately."
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Beef Tacos",
+    "description": "Flavorful ground beef tacos with all your favorite toppings.",
+    "image": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=400",
+    "prepTime": 10,
+    "cookTime": 15,
+    "servings": 6,
+    "difficulty": "Easy",
+    "ingredients": [
+      "500g ground beef",
+      "1 onion, diced",
+      "2 cloves garlic, minced",
+      "2 tbsp taco seasoning",
+      "1/2 cup water",
+      "12 taco shells",
+      "Shredded lettuce",
+      "Diced tomatoes",
+      "Shredded cheese",
+      "Sour cream",
+      "Salsa"
+    ],
+    "instructions": [
+      "In a large skillet, cook ground beef over medium-high heat until browned.",
+      "Add diced onion and garlic, cook until softened.",
+      "Drain excess fat from the pan.",
+      "Stir in taco seasoning and water.",
+      "Simmer for 5 minutes until sauce thickens.",
+      "Warm taco shells according to package directions.",
+      "Fill shells with beef mixture and desired toppings.",
+      "Serve immediately with extra salsa on the side."
+    ]
+  }
+]
