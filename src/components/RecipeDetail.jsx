@@ -1,26 +1,15 @@
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
-import { useRecipes } from '../hooks/useRecipes';   // ← Using the shared hook
 
-const RecipeDetail = () => {
+const RecipeDetail = ({ recipes }) => {
   const { id } = useParams();
-  const { recipes, loading } = useRecipes();
-
-  // Show loading state
-  if (loading) {
-    return <div className="recipe-detail"><p>Loading recipe...</p></div>;
-  }
-
-  // Find the recipe (safe check)
-  const recipe = recipes?.find(r => 
-    r.id === parseInt(id) || r.id === id || String(r.id) === id
-  );
+  const recipe = recipes.find(r => r.id === parseInt(id));
 
   if (!recipe) {
     return (
       <div className="recipe-detail">
         <h2>Recipe not found</h2>
-        <Link to="/">← Back to Recipes</Link>
+        <Link to="/">Back to Recipes</Link>
       </div>
     );
   }
@@ -28,25 +17,21 @@ const RecipeDetail = () => {
   return (
     <div className="recipe-detail">
       <Link to="/" className="back-link">← Back to Recipes</Link>
-      
       <h1>{recipe.title}</h1>
+      <img src={recipe.image} alt={recipe.title} className="detail-image" />
       
-      {recipe.image && (
-        <img src={recipe.image} alt={recipe.title} className="detail-image" />
-      )}
-
       <div className="recipe-info">
         <div className="info-item">
-          <strong>Prep Time:</strong> {recipe.prepTime || recipe.cookTime || 'N/A'} minutes
+          <strong>Prep Time:</strong> {recipe.prepTime} minutes
         </div>
         <div className="info-item">
-          <strong>Cook Time:</strong> {recipe.cookTime || 'N/A'} minutes
+          <strong>Cook Time:</strong> {recipe.cookTime} minutes
         </div>
         <div className="info-item">
-          <strong>Servings:</strong> {recipe.servings || 'N/A'}
+          <strong>Servings:</strong> {recipe.servings}
         </div>
         <div className="info-item">
-          <strong>Difficulty:</strong> {recipe.difficulty || 'N/A'}
+          <strong>Difficulty:</strong> {recipe.difficulty}
         </div>
       </div>
 
@@ -58,7 +43,7 @@ const RecipeDetail = () => {
       <div className="recipe-section">
         <h2>Ingredients</h2>
         <ul className="ingredients-list">
-          {recipe.ingredients?.map((ingredient, index) => (
+          {recipe.ingredients.map((ingredient, index) => (
             <li key={index}>{ingredient}</li>
           ))}
         </ul>
@@ -67,7 +52,7 @@ const RecipeDetail = () => {
       <div className="recipe-section">
         <h2>Instructions</h2>
         <ol className="instructions-list">
-          {recipe.instructions?.map((instruction, index) => (
+          {recipe.instructions.map((instruction, index) => (
             <li key={index}>{instruction}</li>
           ))}
         </ol>

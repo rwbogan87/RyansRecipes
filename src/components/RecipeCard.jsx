@@ -1,28 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { supabase } from '../lib/supabase';
 
-const RecipeCard = ({ recipe, user }) => {
-  const handleDelete = async (recipeId) => {
-    if (!confirm('Are you sure you want to delete this recipe?')) return;
-    try {
-      const { data: { session } } = await supabase.auth.getSession();
-      const res = await fetch(`http://localhost:3001/api/recipes/${recipeId}`, {
-        method: 'DELETE',
-        headers: {
-          'Authorization': `Bearer ${session.access_token}`
-        }
-      });
-      if (res.ok) {
-        window.location.reload();
-      } else {
-        alert('Failed to delete recipe');
-      }
-    } catch (err) {
-      alert('Error: ' + err.message);
-    }
-  };
-
+const RecipeCard = ({ recipe }) => {
   return (
     <div className="recipe-card">
       <img src={recipe.image} alt={recipe.title} />
@@ -36,12 +15,6 @@ const RecipeCard = ({ recipe, user }) => {
         <Link to={`/recipe/${recipe.id}`} className="view-recipe-btn">
           View Recipe
         </Link>
-        {user && recipe.user_id === user.id && (
-          <div className="recipe-actions">
-            <Link to={`/edit/${recipe.id}`} className="edit-btn">Edit</Link>
-            <button className="delete-btn" onClick={() => handleDelete(recipe.id)}>Delete</button>
-          </div>
-        )}
       </div>
     </div>
   );
